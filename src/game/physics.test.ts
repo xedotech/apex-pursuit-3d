@@ -4,9 +4,8 @@ import {
   createInitialVehicleState,
   stepVehiclePhysics,
   applyCollisionImpulse,
-  ROADSTER_CONSTANTS,
-  VehicleInputs,
-} from './physics';
+  type VehicleInputs,
+} from './physics.ts';
 
 const emptyInputs: VehicleInputs = {
   throttle: 0,

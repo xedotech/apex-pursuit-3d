@@ -2,11 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   updateSyndicateAI,
-  EnemyEntity,
-  DroneStrikeTelegraph,
-  HazardEntity,
+  type EnemyEntity,
+  type DroneStrikeTelegraph,
   STAGES,
-} from './rules';
+} from './rules.ts';
 
 test('syndicate AI steps interceptor with pursuit movement toward player lane', () => {
   const initialInterceptor: EnemyEntity = {
